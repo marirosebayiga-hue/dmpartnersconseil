@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prendre rendez-vous · DM &amp; Partners</title>
+<meta name="description" content="Prenez rendez-vous avec DM & Partners : le premier échange est offert.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="DM & Partners, accueil"><img src="logo.svg" alt="DM & Partners"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="index.html">Accueil</a>
+      <a href="solutions.html">Nos solutions</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="cabinet.html">Le cabinet</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="droite">
+      <a class="btn btn-or" href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="cta-long">Prendre rendez-vous</span><span class="cta-court">Rendez-vous</span></a>
+      <details class="burger"><summary>Menu</summary><nav aria-label="Menu">
+      <a href="index.html">Accueil</a>
+      <a href="solutions.html">Nos solutions</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="cabinet.html">Le cabinet</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      </nav></details>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="contact" id="contact" style="min-height:70vh" aria-labelledby="t-contact">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="t-contact">Votre projet mérite d'avancer.</h2>
+        <p class="l">Dites-nous en quelques mots qui vous êtes et ce dont vous avez besoin. Nous revenons vers vous sous 24 heures ouvrées, par le moyen que vous préférez. Le premier échange est offert.</p>
+        <div class="moyens">
+          <a class="moyen" href="tel:+237652840625"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><div><b>Appeler le +237 652 840 625</b><span>Du lundi au vendredi, 9 h à 18 h</span></div></a>
+          <a class="moyen" href="https://wa.me/237652840625?text=Bonjour%20DM%20%26%20Partners%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><div><b>Écrire sur WhatsApp</b><span>Réponse rapide, même numéro</span></div></a>
+          <div class="moyen" style="cursor:default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Yaoundé, Cameroun</b><span>Rendez-vous au cabinet, chez vous ou en visio</span></div></div>
+        </div>
+      </div>
+      <form class="form" id="form-contact" name="rendez-vous" method="POST" action="merci.html" data-netlify="true" netlify-honeypot="site-web" novalidate>
+        <input type="hidden" name="form-name" value="rendez-vous">
+        <p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+        <h3>Demande de rendez-vous</h3>
+        <div class="champs">
+          <label>Vous êtes
+            <select id="f-profil" name="profil" required>
+              <option value="">Choisir…</option>
+              <option data-id="etudiants">Étudiant ou jeune porteur de projet</option>
+              <option data-id="femmes">Femme entrepreneure</option>
+              <option data-id="pme">TPE ou PME</option>
+              <option data-id="cooperatives">Coopérative ou GIE</option>
+              <option data-id="ong">Association ou ONG</option>
+              <option data-id="institutions">Institution ou bailleur</option>
+              <option>Autre</option>
+            </select>
+          </label>
+          <label>Votre besoin
+            <select id="f-besoin" name="besoin">
+              <option value="">Choisir…</option>
+              <option>RDV Conseil</option>
+              <option>Plan d'affaires</option>
+              <option>Dossier de financement</option>
+              <option>Étude de marché</option>
+              <option>Ventes et marketing</option>
+              <option>Formule Essentiel</option>
+              <option>Formule Business</option>
+              <option>Formule Financement</option>
+              <option>Abonnement au Radar des financements</option>
+              <option>Formation ou programme pour une institution</option>
+              <option>Je ne sais pas encore</option>
+            </select>
+          </label>
+          <label>Nom et prénom<input id="f-nom" name="nom" type="text" autocomplete="name" required></label>
+          <label>Téléphone<input id="f-tel" name="telephone" type="tel" autocomplete="tel" placeholder="+237 …" required></label>
+          <label class="plein">E-mail (facultatif)<input id="f-mail" name="email" type="email" autocomplete="email"></label>
+          <label>Être recontacté par
+            <select id="f-moyen" name="recontacter_par"><option>Appel téléphonique</option><option>WhatsApp</option><option>E-mail</option></select>
+          </label>
+          <label>Ville<input id="f-ville" name="ville" type="text" autocomplete="address-level2"></label>
+          <label class="plein">Votre projet en quelques mots<textarea id="f-msg" name="projet" placeholder="Votre activité, où vous en êtes, ce que vous attendez de nous."></textarea></label>
+        </div>
+        <button class="btn btn-or" type="submit">Envoyer ma demande</button>
+        <p class="petit" id="f-info">Vos informations restent confidentielles.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="pied">
+  <div class="wrap">
+    <img src="logo.svg" alt="DM & Partners">
+    <p>Conseil · Accompagnement · Financement · Yaoundé · <a href="tel:+237652840625">+237 652 840 625</a></p>
+    <p><a href="solutions.html">Nos solutions</a> · <a href="tarifs.html">Tarifs</a> · <a href="cabinet.html">Le cabinet</a> · <a href="contact.html">Contact</a></p>
+    <p>© 2026 DM &amp; Partners</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var form=document.getElementById('form-contact');
+  var prof=document.getElementById('f-profil'),bes=document.getElementById('f-besoin');
+  function choisir(sel,val){if(!val)return;for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===val){sel.selectedIndex=i;return;}}}
+  document.querySelectorAll('[data-profil],[data-besoin]').forEach(function(a){
+    a.addEventListener('click',function(){choisir(prof,a.getAttribute('data-profil'));choisir(bes,a.getAttribute('data-besoin'));});
+  });
+  try{var u=new URLSearchParams(location.search),q=u.get('profil');if(q){var o=prof.querySelector('option[data-id="'+q+'"]');if(o)o.selected=true;}choisir(bes,u.get('besoin'));}catch(e){}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var info=document.getElementById('f-info');
+    if(!v('f-profil')||!v('f-nom')||!v('f-tel')){info.textContent='Merci d\u2019indiquer qui vous êtes, votre nom et votre téléphone.';info.style.color='#8C3A2B';return;}
+    var t='Demande de rendez-vous (site DM & Partners)\n'+
+      'Profil : '+v('f-profil')+'\n'+
+      (v('f-besoin')?'Besoin : '+v('f-besoin')+'\n':'')+
+      'Nom : '+v('f-nom')+'\nTéléphone : '+v('f-tel')+'\n'+
+      (v('f-mail')?'E-mail : '+v('f-mail')+'\n':'')+
+      (v('f-ville')?'Ville : '+v('f-ville')+'\n':'')+
+      'Recontacter par : '+v('f-moyen')+'\n'+
+      (v('f-msg')?'Projet : '+v('f-msg'):'');
+    var btn=form.querySelector('button[type=submit]');btn.disabled=true;
+    var wa='https://wa.me/237652840625?text='+encodeURIComponent(t);
+    var data=new URLSearchParams(new FormData(form)).toString();
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data})
+      .then(function(r){if(!r.ok)throw 0;
+        form.innerHTML='<h3>Merci, votre demande est bien envoyée !</h3><p class="l" style="margin-top:12px">Nous revenons vers vous sous 24 heures ouvrées. Vous pouvez aussi nous écrire tout de suite sur WhatsApp.</p><div class="actions" style="margin-top:18px"><a class="btn btn-ligne" target="_blank" rel="noopener" href="'+wa+'">Envoyer aussi sur WhatsApp</a></div>';})
+      .catch(function(){btn.disabled=false;window.open(wa,'_blank','noopener');
+        info.style.color='';info.textContent='Merci ! Votre demande est prête sur WhatsApp : il vous suffit d\u2019appuyer sur Envoyer.';});
+  });
+})();
+</script>
+</body>
+</html>
