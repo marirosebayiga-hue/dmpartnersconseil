@@ -313,3 +313,8 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .temos-2{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:900px){.temos,.temos-2{grid-template-columns:minmax(0,1fr)}}
 .formule .tarif{margin-top:auto;border-top:1px solid var(--filet);padding-top:16px;font-size:.88rem;color:var(--gris)}
+
+.temo-large{margin-top:20px;flex-direction:row;align-items:center;gap:32px}
+.temo-large blockquote{flex:1 1 55%;font-size:1.45rem}
+.temo-large figcaption{flex:0 1 45%}
+@media (max-width:900px){.temo-large{flex-direction:column;align-items:flex-start}}
