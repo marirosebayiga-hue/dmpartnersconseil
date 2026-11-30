@@ -310,5 +310,6 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .temo .av{width:52px;height:52px;border-radius:50%;overflow:hidden;flex:none;background:var(--ivoire);border:1px solid var(--or);display:grid;place-items:center}
 .temo .av img{width:100%;height:100%;object-fit:cover}.temo .av span{font-family:var(--display);font-size:1.25rem;color:var(--or-fonce);font-weight:600}
 .temo b{display:block;font-size:.95rem}.temo small{display:block;color:var(--gris);font-size:.82rem;line-height:1.4}
-@media (max-width:900px){.temos{grid-template-columns:minmax(0,1fr)}}
+.temos-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.temos,.temos-2{grid-template-columns:minmax(0,1fr)}}
 .formule .tarif{margin-top:auto;border-top:1px solid var(--filet);padding-top:16px;font-size:.88rem;color:var(--gris)}
