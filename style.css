@@ -474,9 +474,3 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 @media (max-width:900px){.rf-agenda-wrap{grid-template-columns:minmax(0,1fr)}.rf-photo-haute img{aspect-ratio:16/10}}
 @media (max-width:640px){.rf-couverture{min-height:640px}.rf-couverture::after{background:linear-gradient(0deg,rgba(14,47,58,.95) 0%,rgba(14,47,58,.75) 55%,rgba(14,47,58,.1) 100%)}.rf-couv-img{object-position:50% 15%}.rf-couv-txt{padding-block:36px}.rf-accroches b{font-size:1.6rem}}
 @media (min-width:901px){.rf-couverture{min-height:640px}.rf-couv-img{left:auto;width:46%;object-position:50% 30%}.rf-couverture::after{left:auto;width:46%;background:linear-gradient(90deg,rgba(14,47,58,.55) 0%,rgba(14,47,58,0) 30%)}.rf-couv-txt>*{max-width:50%}}
-/* Sans photo en attendant des images libres : couverture pleine largeur, agenda sur une colonne */
-.rf-couverture:not(:has(.rf-couv-img))::after{display:none}
-.rf-couverture:not(:has(.rf-couv-img)) .rf-couv-txt>*{max-width:none}
-.rf-agenda-wrap:not(:has(.rf-photo)){grid-template-columns:minmax(0,1fr)}
-.rf-agenda-wrap:not(:has(.rf-photo)) .rf-agenda{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:900px){.rf-agenda-wrap:not(:has(.rf-photo)) .rf-agenda{grid-template-columns:repeat(2,minmax(0,1fr))}}
