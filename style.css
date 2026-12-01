@@ -448,3 +448,29 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .rf-mag .rf-couv-k{color:var(--rf-vert)}
 .rf-mag .rf-couv-d{border-bottom-color:var(--rf-corail)}
 .rf-mag #le-radar .btn-or{background:var(--rf-soleil);border-color:var(--rf-soleil);color:var(--rf-nuit)}
+
+/* Web-magazine : couverture photo et images */
+.rf-couverture{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--rf-nuit)}
+.rf-couv-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.rf-couverture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,47,58,.92) 0%,rgba(14,47,58,.7) 38%,rgba(14,47,58,0) 70%)}
+.rf-couv-txt{position:relative;z-index:1;width:100%;padding-block:56px}
+.rf-couv-sur{font-size:.85rem;font-weight:600;color:var(--rf-soleil)}
+.rf-couverture h1{font-size:clamp(4rem,12vw,9rem);font-weight:600;line-height:.85;letter-spacing:-.02em;margin-top:12px}
+.rf-couverture h1 em{color:var(--rf-corail);font-weight:500}
+.rf-couv-date{font-family:var(--display);font-size:1.6rem;margin-top:10px}
+.rf-accroches{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;max-width:440px}
+.rf-accroches a{display:block;text-decoration:none;border-left:3px solid var(--rf-corail);padding:4px 0 4px 14px;font-size:1rem}
+.rf-accroches b{display:block;font-family:var(--display);font-variant-numeric:lining-nums;font-size:2rem;font-weight:600;line-height:1.05;color:var(--rf-soleil)}
+.rf-photo{margin:0 0 22px;position:relative}
+.rf-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.rf-photo figcaption{font-size:.78rem;color:var(--gris);margin-top:6px}
+.rf-agenda-wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center}
+.rf-photo-haute{margin:0}
+.rf-photo-haute img{aspect-ratio:3/4;border:6px solid #fff}
+.rf-agenda-wrap .rf-agenda{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rf-couv-pile{position:relative;padding:24px 0 24px 24px}
+.rf-pile-img{position:absolute;left:0;top:0;width:70%;height:80%;object-fit:cover;opacity:.95}
+.rf-couv-pile .rf-couv{position:relative;margin-left:auto;margin-right:0}
+@media (max-width:900px){.rf-agenda-wrap{grid-template-columns:minmax(0,1fr)}.rf-photo-haute img{aspect-ratio:16/10}}
+@media (max-width:640px){.rf-couverture{min-height:640px}.rf-couverture::after{background:linear-gradient(0deg,rgba(14,47,58,.95) 0%,rgba(14,47,58,.75) 55%,rgba(14,47,58,.1) 100%)}.rf-couv-img{object-position:50% 15%}.rf-couv-txt{padding-block:36px}.rf-accroches b{font-size:1.6rem}}
+@media (min-width:901px){.rf-couverture{min-height:640px}.rf-couv-img{left:auto;width:46%;object-position:50% 30%}.rf-couverture::after{left:auto;width:46%;background:linear-gradient(90deg,rgba(14,47,58,.55) 0%,rgba(14,47,58,0) 30%)}.rf-couv-txt>*{max-width:50%}}
