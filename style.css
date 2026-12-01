@@ -399,3 +399,52 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .rf-som span{font-family:var(--display);font-size:1.2rem;color:var(--or-fonce);font-weight:600}
 @media (max-width:900px){.rf-phare,.rf-couv-wrap{grid-template-columns:minmax(0,1fr)}.rf-phare-r{border-left:0;border-top:1px solid var(--filet)}.rf-agenda{grid-template-columns:repeat(2,minmax(0,1fr))}.rf-corps{columns:1}}
 @media (max-width:560px){.rf-mast-meta{text-align:left}.rf-couv{max-width:260px}.rf-couv-n{font-size:4.2rem}}
+
+/* Web-magazine : palette propre au Radar Flash (plus vivante que la charte du cabinet) */
+.rf-mag{--rf-nuit:#0E2F3A;--rf-ocean:#0B5D7A;--rf-vert:#1F6B4E;--rf-corail:#E4572E;--rf-soleil:#F3B23C;--rf-creme:#FBF3E4;--rf-sable:#F6E7CF}
+.rf-mag .rf-mast{background:var(--rf-nuit);color:var(--rf-creme);border-bottom:0}
+.rf-mag .rf-mast .eyebrow{color:var(--rf-soleil)}
+.rf-mag .rf-mast .eyebrow::before{background:var(--rf-soleil)}
+.rf-mag .rf-mast h1 em{color:var(--rf-corail)}
+.rf-mag .rf-mast-meta{color:#C9D6D9}
+.rf-mag .rf-mast-meta b{color:var(--rf-creme)}
+.rf-mag .rf-sommaire{border-top-color:rgba(251,243,228,.25)}
+.rf-mag .rf-sommaire a:hover{color:var(--rf-soleil)}
+.rf-mag #une{background:var(--rf-creme)}
+.rf-mag #une .rf-k{color:var(--rf-vert)}
+.rf-mag .rf-corps p:first-child::first-letter{color:var(--rf-corail)}
+.rf-mag .rf-faire{border-left-color:var(--rf-vert);background:#fff}
+.rf-mag .rf-une .rf-chiffre{background:var(--rf-corail);color:#fff;border-top:0}
+.rf-mag .rf-une .rf-chiffre .rf-k{color:#FFE3D6}
+.rf-mag .rf-une .rf-chiffre b{color:#fff}
+.rf-mag .rf-une .rf-chiffre b small{color:#FFE3D6}
+.rf-mag .rf-une .rf-chiffre .btn{background:#fff;color:var(--encre);border-color:#fff}
+.rf-mag .rf-citation{border-left-color:var(--rf-corail);color:var(--rf-nuit)}
+.rf-mag #phare{background:var(--rf-ocean);color:#fff}
+.rf-mag #phare .eyebrow{color:#BFE6F2}
+.rf-mag #phare .eyebrow::before{background:#BFE6F2}
+.rf-mag .rf-phare{border:0;background:#fff;color:var(--encre)}
+.rf-mag .rf-phare-r{background:#E8F4F8;border-left:0}
+.rf-mag .rf-phare .rf-lead{color:#3B4A50}
+.rf-mag .rf-phare .btn-or{background:var(--rf-ocean);border-color:var(--rf-ocean);color:#fff}
+.rf-mag .rf-phare .btn-ligne{border-color:var(--rf-ocean);color:var(--rf-ocean)}
+.rf-mag .rf-cd div{border:0;background:var(--rf-nuit);color:#fff}
+.rf-mag .rf-cd span{color:#BFE6F2}
+.rf-mag .rf-fiche div{border-bottom-color:#C7E1EA}
+.rf-mag .rf-verrou{border-color:var(--rf-ocean)}
+.rf-mag .rf-src a{color:var(--rf-ocean)}
+.rf-mag #agenda{background:var(--rf-soleil)}
+.rf-mag #agenda .eyebrow{color:var(--rf-nuit)}
+.rf-mag #agenda .eyebrow::before{background:var(--rf-nuit)}
+.rf-mag .rf-agenda li{background:#fff;border-top:0;padding:16px}
+.rf-mag .rf-agenda b{color:var(--rf-corail)}
+.rf-mag #le-radar{background:var(--rf-vert);color:#fff}
+.rf-mag #le-radar .eyebrow{color:#CFE8DA}
+.rf-mag #le-radar .eyebrow::before{background:#CFE8DA}
+.rf-mag #le-radar .l{color:#E3F1E9}
+.rf-mag .rf-som li{border-bottom-color:rgba(255,255,255,.2)}
+.rf-mag .rf-som span{color:var(--rf-soleil)}
+.rf-mag .rf-couv{border:0;border-top:6px solid var(--rf-corail);color:var(--encre)}
+.rf-mag .rf-couv-k{color:var(--rf-vert)}
+.rf-mag .rf-couv-d{border-bottom-color:var(--rf-corail)}
+.rf-mag #le-radar .btn-or{background:var(--rf-soleil);border-color:var(--rf-soleil);color:var(--rf-nuit)}
