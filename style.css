@@ -474,3 +474,32 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 @media (max-width:900px){.rf-agenda-wrap{grid-template-columns:minmax(0,1fr)}.rf-photo-haute img{aspect-ratio:16/10}}
 @media (max-width:640px){.rf-couverture{min-height:640px}.rf-couverture::after{background:linear-gradient(0deg,rgba(14,47,58,.95) 0%,rgba(14,47,58,.75) 55%,rgba(14,47,58,.1) 100%)}.rf-couv-img{object-position:50% 15%}.rf-couv-txt{padding-block:36px}.rf-accroches b{font-size:1.6rem}}
 @media (min-width:901px){.rf-couverture{min-height:640px}.rf-couv-img{left:auto;width:46%;object-position:50% 30%}.rf-couverture::after{left:auto;width:46%;background:linear-gradient(90deg,rgba(14,47,58,.55) 0%,rgba(14,47,58,0) 30%)}.rf-couv-txt>*{max-width:50%}}
+
+/* Tarifs du Radar (maquette de Delphine, 02/12/2026) */
+.rf-abo-titre{text-align:center;max-width:760px;margin-left:auto;margin-right:auto}
+.rf-abo-titre .eyebrow{justify-content:center;color:var(--rf-corail)}
+.rf-abo-titre .eyebrow::before{display:none}
+.rf-duree{display:inline-flex;gap:4px;margin-top:22px;padding:4px;background:#fff;border:1px solid var(--filet);border-radius:999px;flex-wrap:wrap;justify-content:center}
+.rf-duree button{font:inherit;font-size:.9rem;font-weight:600;border:0;background:transparent;color:var(--encre);padding:8px 16px;border-radius:999px;cursor:pointer}
+.rf-duree button em{font-style:normal;font-size:.75rem;color:var(--rf-corail);margin-left:4px}
+.rf-duree button[aria-pressed="true"]{background:var(--rf-nuit);color:#fff}
+.rf-duree button[aria-pressed="true"] em{color:#FFB4A2}
+.rf-mag .rf-offre{border-top:3px solid var(--rf-nuit)}
+.rf-offre-d{margin:8px 0 0;color:var(--gris);font-size:.95rem;line-height:1.5}
+.rf-offre .rf-prix{margin-top:18px;padding:16px 0;border-top:1px solid var(--filet);border-bottom:1px solid var(--filet)}
+.rf-offre ul{margin-top:16px;flex:1}
+.rf-mag .rf-offre li::before{content:"✓";width:auto;height:auto;background:none;top:0;color:var(--rf-corail);font-weight:700;font-size:.85rem}
+.rf-offre li{padding-left:20px}
+.rf-mag .rf-vedette{background:var(--rf-nuit);border:2px solid var(--rf-corail);position:relative;box-shadow:0 18px 40px rgba(14,47,58,.25)}
+.rf-vedette .rf-offre-d{color:#C9D6D9}
+.rf-vedette .rf-k{color:#C9D6D9}
+.rf-badge{align-self:flex-start;margin:0 0 12px;background:var(--rf-corail);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.rf-vedette .rf-prix b{font-size:2.4rem}
+.rf-vedette .rf-prix b small{font-family:var(--texte);font-size:.9rem;color:#C9D6D9;font-weight:400}
+.rf-vedette .rf-prix>small{display:block;color:#C9D6D9;margin-top:4px}
+.rf-soit{display:block;margin-top:6px;color:#FFB4A2;font-weight:600;font-size:.88rem}
+.rf-vedette .rf-prix{border-color:rgba(255,255,255,.15)}
+.btn-rouge{background:var(--rf-corail);color:#fff;border-color:var(--rf-corail)}
+.btn-rouge:hover{background:#c94420;border-color:#c94420;color:#fff}
+.rf-duree{display:flex;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;align-self:center}
+@media (max-width:520px){.rf-duree button{font-size:.8rem;padding:8px 10px}.rf-duree button em{display:block;margin:0}}
