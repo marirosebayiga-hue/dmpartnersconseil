@@ -318,3 +318,42 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .temo-large blockquote{flex:1 1 55%;font-size:1.45rem}
 .temo-large figcaption{flex:0 1 45%}
 @media (max-width:900px){.temo-large{flex-direction:column;align-items:flex-start}}
+
+/* Page Le Radar : Radar Flash et abonnement */
+.rf-une{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:start}
+.rf-une h2{font-size:clamp(2rem,4vw,3rem);margin-top:16px}
+.rf-lead{margin-top:16px;color:var(--gris);font-size:1.05rem}
+.rf-cd{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.rf-cd div{border:1px solid var(--encre);padding:8px 16px;text-align:center;min-width:88px}
+.rf-cd b{display:block;font-family:var(--display);font-variant-numeric:lining-nums tabular-nums;font-size:2.6rem;font-weight:600;line-height:1}
+.rf-cd span{font-size:.8rem;color:var(--gris)}
+.rf-cd p{flex-basis:100%;font-size:.85rem;color:var(--gris)}
+.rf-src{font-size:.85rem;color:var(--gris);margin-top:14px}
+.rf-src a{color:var(--or-fonce);font-weight:600}
+.rf-k{font-size:.82rem;font-weight:600;color:var(--or-fonce)}
+.rf-cote{display:grid;gap:16px}
+.rf-chiffre{background:var(--ivoire);border-top:2px solid var(--or);padding:24px}
+.rf-chiffre b{display:block;font-family:var(--display);font-variant-numeric:lining-nums;font-size:clamp(3.2rem,6vw,4.6rem);font-weight:600;line-height:1;color:var(--or-fonce);margin-top:6px;white-space:nowrap}
+.rf-chiffre b small{font-size:1.6rem;color:var(--encre);font-weight:500}
+.rf-chiffre p{margin-top:8px}
+.rf-chiffre .btn{margin-top:14px}
+.rf-mercredi{background:var(--encre);color:var(--blanc);padding:24px}
+.rf-mercredi .rf-k{color:#E9DCC2}
+.rf-mercredi ul,.rf-offre ul{list-style:none;padding:0;margin:12px 0 0;font-size:.95rem;line-height:1.5}
+.rf-mercredi li,.rf-offre li{padding-left:16px;position:relative;margin-bottom:6px}
+.rf-mercredi li::before,.rf-offre li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:1px;background:var(--or)}
+.rf-mercredi .btn{margin-top:14px}
+.rf-offres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rf-offre{display:flex;flex-direction:column;background:var(--blanc);border:1px solid var(--filet);border-top:2px solid var(--or);padding:26px}
+.rf-offre h3{font-size:1.7rem;font-weight:600;margin-top:6px}
+.rf-offre .btn{margin-top:16px;justify-content:center}
+.rf-prix{margin-top:auto;padding-top:18px;border-top:1px solid var(--filet)}
+.rf-prix b{display:block;font-family:var(--display);font-variant-numeric:lining-nums;font-size:2.2rem;font-weight:600;line-height:1.1}
+.rf-prix small{font-size:.82rem;color:var(--gris)}
+.rf-noir{background:var(--encre);color:var(--blanc);border-color:var(--encre)}
+.rf-noir .rf-k{color:#E9DCC2}
+.rf-noir .rf-prix{border-color:#3A3A3A}
+.rf-noir .rf-prix small{color:#D9CFBD}
+.rf-archives .ligne{align-items:center}
+@media (max-width:900px){.rf-une,.rf-offres{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.rf-cd div{flex:1;min-width:0}.rf-cd b{font-size:2.1rem}}
