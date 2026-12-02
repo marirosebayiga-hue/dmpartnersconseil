@@ -513,3 +513,18 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
   nav.menu a[aria-current]{color:var(--or-fonce);box-shadow:inset 0 -2px 0 var(--or)}
 }
 @media (max-width:560px){nav.menu{justify-content:center;gap:8px 18px}}
+
+/* Mentions légales */
+.legal{padding:10px 0 80px}
+.legal .wrap{max-width:760px}
+.legal h2{font-size:1.9rem;margin:44px 0 12px;padding-top:22px;border-top:1px solid var(--filet)}
+.legal h2:first-child{margin-top:0;border-top:0;padding-top:0}
+.legal h3{font-family:var(--texte);font-size:1rem;font-weight:600;margin:22px 0 6px;color:var(--encre)}
+.legal p{color:var(--gris);line-height:1.7}
+.legal a{color:var(--or-fonce)}
+.legal .maj{margin-top:30px;font-size:.85rem}
+
+/* Bouton de langue FR / EN */
+.lang{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 8px;border:1px solid var(--filet);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--encre)}
+.lang:hover{border-color:var(--or);color:var(--or-fonce)}
+header .droite{display:flex;align-items:center;gap:10px}
