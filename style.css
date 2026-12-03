@@ -528,3 +528,14 @@ nav.menu a[aria-current]{color:var(--encre);font-weight:600}
 .lang{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:40px;padding:0 8px;border:1px solid var(--filet);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--encre)}
 .lang:hover{border-color:var(--or);color:var(--or-fonce)}
 header .droite{display:flex;align-items:center;gap:10px}
+
+/* Radar sans photo (décision de Delphine du 03/12/2026 : pas de photos d'incubés sur le Radar DM & Partners) */
+.rf-sans-photo::after{display:none}
+.rf-sans-photo::before{content:"";position:absolute;right:-120px;top:-120px;width:min(70vw,620px);aspect-ratio:1;border-radius:50%;border:clamp(28px,5vw,64px) solid var(--rf-corail);opacity:.95}
+.rf-sans-photo .rf-couv-txt{position:relative;z-index:1}
+.rf-sans-photo{background:radial-gradient(circle at 80% 68%,var(--rf-soleil) 0 64px,transparent 65px),var(--rf-nuit)}
+@media (max-width:640px){.rf-sans-photo::before{right:-90px;top:-90px;width:300px}}
+.rf-agenda-seul{grid-template-columns:minmax(0,1fr)!important}
+.rf-agenda-seul .rf-agenda{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.rf-agenda-seul .rf-agenda{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.rf-sans-photo{background:var(--rf-nuit);min-height:560px}.rf-sans-photo::before{right:-110px;top:-130px;width:280px;border-width:26px}}
