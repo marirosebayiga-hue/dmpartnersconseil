@@ -89,12 +89,12 @@
             </select>
           </label>
           <label>Nom et prénom<input id="f-nom" name="nom" type="text" autocomplete="name" required></label>
-          <label>Téléphone<input id="f-tel" name="telephone" type="tel" autocomplete="tel" placeholder="+237 …" required></label>
+          <label>Téléphone<input id="f-tel" name="telephone" type="tel" autocomplete="tel" placeholder="Avec l’indicatif : +237, +33, +1…" required></label>
           <label class="plein">E-mail (facultatif)<input id="f-mail" name="email" type="email" autocomplete="email"></label>
           <label>Être recontacté par
             <select id="f-moyen" name="recontacter_par"><option>Appel téléphonique</option><option>WhatsApp</option><option>E-mail</option></select>
           </label>
-          <label>Ville<input id="f-ville" name="ville" type="text" autocomplete="address-level2"></label>
+          <label>Ville et pays<input id="f-ville" name="ville" type="text" autocomplete="address-level2"></label>
           <label class="plein">Votre projet en quelques mots<textarea id="f-msg" name="projet" placeholder="Votre activité, où vous en êtes, ce que vous attendez de nous."></textarea></label>
         </div>
         <button class="btn btn-or" type="submit">Envoyer ma demande</button>
@@ -130,13 +130,13 @@
       (v('f-besoin')?'Besoin : '+v('f-besoin')+'\n':'')+
       'Nom : '+v('f-nom')+'\nTéléphone : '+v('f-tel')+'\n'+
       (v('f-mail')?'E-mail : '+v('f-mail')+'\n':'')+
-      (v('f-ville')?'Ville : '+v('f-ville')+'\n':'')+
+      (v('f-ville')?'Ville et pays : '+v('f-ville')+'\n':'')+
       'Recontacter par : '+v('f-moyen')+'\n'+
       (v('f-msg')?'Projet : '+v('f-msg'):'');
     var btn=form.querySelector('button[type=submit]');btn.disabled=true;
     var wa='https://wa.me/237652840625?text='+encodeURIComponent(t);
     var hp=form.querySelector('[name="site-web"]');if(hp&&hp.value){return;}
-    var data={_subject:'Demande de rendez-vous : '+v('f-nom'),_template:'table',Profil:v('f-profil'),Besoin:v('f-besoin'),Nom:v('f-nom'),Telephone:v('f-tel'),Email:v('f-mail'),Ville:v('f-ville'),Recontacter_par:v('f-moyen'),Projet:v('f-msg'),Page:location.pathname};
+    var data={_subject:'Demande de rendez-vous : '+v('f-nom'),_template:'table',Profil:v('f-profil'),Besoin:v('f-besoin'),Nom:v('f-nom'),Telephone:v('f-tel'),Email:v('f-mail'),Ville_et_pays:v('f-ville'),Recontacter_par:v('f-moyen'),Projet:v('f-msg'),Page:location.pathname};
     if(v('f-mail'))data._replyto=v('f-mail');
     fetch('https://formsubmit.co/ajax/contact@dmpartnersconseil.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json();})
