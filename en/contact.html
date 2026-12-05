@@ -90,12 +90,12 @@
             </select>
           </label>
           <label>Full name<input id="f-nom" name="nom" type="text" autocomplete="name" required></label>
-          <label>Phone (with country code)<input id="f-tel" name="telephone" type="tel" autocomplete="tel" placeholder="With country code: +237, +33, +1…" required></label>
+          <label>Phone<span class="tel-ligne"><select id="f-ind" name="indicatif" aria-label="Country"></select><input id="f-tel" name="telephone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="6XX XX XX XX" required></span></label>
           <label class="plein">Email (optional)<input id="f-mail" name="email" type="email" autocomplete="email"></label>
           <label>Contact me by
             <select id="f-moyen" name="recontacter_par"><option>Phone call</option><option>WhatsApp</option><option>Email</option></select>
           </label>
-          <label>City and country<input id="f-ville" name="ville" type="text" autocomplete="address-level2"></label>
+          <label>City<input id="f-ville" name="ville" type="text" autocomplete="address-level2"></label>
           <label class="plein">Your project in a few words<textarea id="f-msg" name="projet" placeholder="Your business, where you are now, what you expect from us."></textarea></label>
         </div>
         <button class="btn btn-or" type="submit">Send my request</button>
@@ -121,6 +121,13 @@
     a.addEventListener('click',function(){choisir(prof,a.getAttribute('data-profil'));choisir(bes,a.getAttribute('data-besoin'));});
   });
   try{var u=new URLSearchParams(location.search),q=u.get('profil');if(q){var o=prof.querySelector('option[data-id="'+q+'"]');if(o)o.selected=true;}choisir(bes,u.get('besoin'));}catch(e){}
+  var ind=document.getElementById('f-ind'),EN=document.documentElement.lang==='en',PAYS=[["CM","237","Cameroun","Cameroon"],["ZA","27","Afrique du Sud","South Africa"],["DZ","213","Algérie","Algeria"],["DE","49","Allemagne","Germany"],["AO","244","Angola","Angola"],["SA","966","Arabie saoudite","Saudi Arabia"],["BE","32","Belgique","Belgium"],["BF","226","Burkina Faso","Burkina Faso"],["BI","257","Burundi","Burundi"],["BJ","229","Bénin","Benin"],["CA","1","Canada","Canada"],["CV","238","Cap-Vert","Cape Verde"],["CN","86","Chine","China"],["KM","269","Comores","Comoros"],["CG","242","Congo","Congo"],["CD","243","Congo (RDC)","DR Congo"],["CI","225","Côte d’Ivoire","Côte d’Ivoire"],["DJ","253","Djibouti","Djibouti"],["EG","20","Égypte","Egypt"],["AE","971","Émirats arabes unis","United Arab Emirates"],["ES","34","Espagne","Spain"],["US","1","États-Unis","United States"],["ET","251","Éthiopie","Ethiopia"],["FR","33","France","France"],["GA","241","Gabon","Gabon"],["GM","220","Gambie","Gambia"],["GH","233","Ghana","Ghana"],["GN","224","Guinée","Guinea"],["GQ","240","Guinée équatoriale","Equatorial Guinea"],["GW","245","Guinée-Bissau","Guinea-Bissau"],["IN","91","Inde","India"],["IT","39","Italie","Italy"],["JP","81","Japon","Japan"],["KE","254","Kenya","Kenya"],["LR","231","Liberia","Liberia"],["LU","352","Luxembourg","Luxembourg"],["MG","261","Madagascar","Madagascar"],["ML","223","Mali","Mali"],["MA","212","Maroc","Morocco"],["MU","230","Maurice","Mauritius"],["MR","222","Mauritanie","Mauritania"],["MZ","258","Mozambique","Mozambique"],["NE","227","Niger","Niger"],["NG","234","Nigeria","Nigeria"],["UG","256","Ouganda","Uganda"],["NL","31","Pays-Bas","Netherlands"],["PT","351","Portugal","Portugal"],["QA","974","Qatar","Qatar"],["GB","44","Royaume-Uni","United Kingdom"],["RW","250","Rwanda","Rwanda"],["CF","236","République centrafricaine","Central African Republic"],["ST","239","Sao Tomé-et-Principe","São Tomé and Príncipe"],["SC","248","Seychelles","Seychelles"],["SL","232","Sierra Leone","Sierra Leone"],["CH","41","Suisse","Switzerland"],["SN","221","Sénégal","Senegal"],["TZ","255","Tanzanie","Tanzania"],["TD","235","Tchad","Chad"],["TG","228","Togo","Togo"],["TN","216","Tunisie","Tunisia"],["TR","90","Turquie","Turkey"],["ZM","260","Zambie","Zambia"],["ZW","263","Zimbabwe","Zimbabwe"]];
+  function drap(c){return String.fromCodePoint(127397+c.charCodeAt(0),127397+c.charCodeAt(1));}
+  var L=PAYS.slice(1).sort(function(a,b){return (EN?a[3]:a[2]).localeCompare(EN?b[3]:b[2],EN?'en':'fr');});L.unshift(PAYS[0]);
+  L.forEach(function(r){var o=document.createElement('option');o.value=r[1];o.setAttribute('data-pays',EN?r[3]:r[2]);o.textContent=drap(r[0])+' +'+r[1]+'\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0· '+(EN?r[3]:r[2]);ind.appendChild(o);});
+  var o2=document.createElement('option');o2.value='';o2.setAttribute('data-pays','');o2.textContent=EN?'🌍 Other country':'🌍 Autre pays';ind.appendChild(o2);
+  function pays(){var o=ind.options[ind.selectedIndex];return o?o.getAttribute('data-pays'):'';}
+  function tel(){var n=document.getElementById('f-tel').value.trim();if(/^(\+|00)/.test(n)||!ind.value)return n;var T=[33,32,44,49,31,41,234,233,254,27,212,213,20,91,81,86,90,255,256,250,251,260,263,966,971,261,243];if(T.indexOf(+ind.value)>-1)n=n.replace(/^0+/,'');return '+'+ind.value+' '+n;}
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var v=function(id){return document.getElementById(id).value.trim();};
@@ -129,15 +136,15 @@
     var t='Meeting request (DM & Partners website, EN)\n'+
       'Profil : '+v('f-profil')+'\n'+
       (v('f-besoin')?'Besoin : '+v('f-besoin')+'\n':'')+
-      'Nom : '+v('f-nom')+'\nTéléphone : '+v('f-tel')+'\n'+
+      'Nom : '+v('f-nom')+'\nTéléphone : '+tel()+'\nPays : '+pays()+'\n'+
       (v('f-mail')?'E-mail : '+v('f-mail')+'\n':'')+
-      (v('f-ville')?'Ville et pays : '+v('f-ville')+'\n':'')+
+      (v('f-ville')?'Ville : '+v('f-ville')+'\n':'')+
       'Recontacter par : '+v('f-moyen')+'\n'+
       (v('f-msg')?'Projet : '+v('f-msg'):'');
     var btn=form.querySelector('button[type=submit]');btn.disabled=true;
     var wa='https://wa.me/237652840625?text='+encodeURIComponent(t);
     var hp=form.querySelector('[name="site-web"]');if(hp&&hp.value){return;}
-    var data={_subject:'Demande de rendez-vous : '+v('f-nom'),_template:'table',Profil:v('f-profil'),Besoin:v('f-besoin'),Nom:v('f-nom'),Telephone:v('f-tel'),Email:v('f-mail'),Ville_et_pays:v('f-ville'),Recontacter_par:v('f-moyen'),Projet:v('f-msg'),Page:location.pathname};
+    var data={_subject:'Demande de rendez-vous : '+v('f-nom'),_template:'table',Profil:v('f-profil'),Besoin:v('f-besoin'),Nom:v('f-nom'),Telephone:tel(),Email:v('f-mail'),Pays:pays(),Ville:v('f-ville'),Recontacter_par:v('f-moyen'),Projet:v('f-msg'),Page:location.pathname};
     if(v('f-mail'))data._replyto=v('f-mail');
     fetch('https://formsubmit.co/ajax/contact@dmpartnersconseil.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json();})

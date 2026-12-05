@@ -556,3 +556,7 @@ header .droite{display:flex;align-items:center;gap:10px}
 .ref li b{color:var(--encre);font-weight:600}
 @media(max-width:900px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.refs{grid-template-columns:1fr}}
+
+.form .tel-ligne{display:flex;gap:6px}
+.form .tel-ligne select{width:auto;width:6.6em;flex:0 0 auto;padding-right:6px}
+.form .tel-ligne input{flex:1;min-width:0}
