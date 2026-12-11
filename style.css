@@ -560,3 +560,4 @@ header .droite{display:flex;align-items:center;gap:10px}
 .form .tel-ligne{display:flex;gap:6px}
 .form .tel-ligne select{width:auto;width:6.6em;flex:0 0 auto;padding-right:6px}
 .form .tel-ligne input{flex:1;min-width:0}
+.rf-dl{margin-top:26px}
