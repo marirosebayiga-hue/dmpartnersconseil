@@ -560,3 +560,5 @@ header .droite{display:flex;align-items:center;gap:10px}
 .form .tel-ligne{display:flex;gap:6px}
 .form .tel-ligne select{width:auto;width:6.6em;flex:0 0 auto;padding-right:6px}
 .form .tel-ligne input{flex:1;min-width:0}
+.rf-dl{margin-top:26px}
+.rf-essai-b{display:inline-block;margin:14px auto 4px;padding:10px 16px;border:1.5px dashed var(--rf-corail,#E4572E);background:#fff;font-size:.95rem}.rf-essai h4{color:var(--rf-corail,#E4572E)}
